@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SePlatform.Domain.Agent Name="host">
+  <EntryPointNetAgent Name="local" Address="127.0.0.1" Port="1010" />
+  <InstalledComponents>
+    <SePlatform.Server Name="Server" ServiceName="SePlatform.Server" />
+  </InstalledComponents>
+  <Server>
+    <Components StoragePath="/var/lib/SePlatform.Domain/Storage">
+      <Component InstalledName="Server" Name="Server" />
+    </Components>
+  </Server>
+  <Options LoggerLevel="2" />
+</SePlatform.Domain.Agent>

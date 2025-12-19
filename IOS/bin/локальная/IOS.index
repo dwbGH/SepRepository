@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BinaryIndex>
+  <Name>IOS</Name>
+  <Id>f37cb862-5e00-4251-a294-30e44591696e</Id>
+  <Version>1.0.0.d1</Version>
+  <Hash>2F8DB5B380AE42FDDFCCD64D2C89CAF1</Hash>
+  <Dependencies>
+    <Dependency Name="Om.System" Id="25f6bbf2-7e85-4083-acb5-88e8c3014e86" Version="1.0.0.0" />
+    <Dependency Name="Om.Server" Id="2cb837d5-aaa9-4102-9071-e35ec4961aae" Version="1.0.0.0" />
+  </Dependencies>
+</BinaryIndex>

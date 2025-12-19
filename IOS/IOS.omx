@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<omx xmlns="system" migration="41" xmlns:dp="automation.deployment" xmlns:eth="automation.ethernet" xmlns:srv="server" xmlns:ct="automation.control">
+  <link-unit name="System" uuid="e0de0244-4bcf-4431-a196-8aecb53f2dd7" target="Om.System" />
+  <link-unit name="Server" uuid="45154c07-a247-49ca-83ff-d1a4f18482b0" target="Om.Server" />
+  <dp:domain name="Domain" uuid="f27567d7-c2a3-49ec-aa19-ab75ad52aa27" address="local">
+    <dp:domain-node name="host" uuid="95fb5cfc-1199-470a-9014-91fed517ff4b">
+      <eth:ethernet-adapter name="EthernetAdapter" uuid="0ad6c3a6-a09a-456b-ad58-3ed91829797a" network="Ethernet" address="192.168.9.138" />
+      <srv:io-server name="Server" uuid="b81d1c67-d2b5-4087-8120-463252261181">
+        <srv:opcaeserver-module name="AeServer" uuid="339e2523-0c66-4f27-a4cb-f7f59db4ff47" />
+        <srv:opcua-module name="UaServer" uuid="4a69b9b4-65d1-4128-931e-3944433e4492" />
+        <srv:tcp-server name="TcpServer" history-port="4950" uuid="3c2a7397-f2d4-42ba-9a5d-c6a5b308cd16" />
+        <srv:history-module name="HistoryModule" uuid="52efbc34-44c6-4953-b1ba-8ca18651bd1c" />
+        <dp:application-object name="Application" uuid="7aefef70-611a-4a80-8518-c648c5b66231">
+          <ct:object name="Object" uuid="f66ae01d-4b3f-4dbb-8e6e-2e93f43afb7e">
+            <ct:parameter name="Parameter" uuid="b0a6a6d5-a80a-4ad6-b81a-6e00891e8848" type="int8" />
+          </ct:object>
+        </dp:application-object>
+      </srv:io-server>
+    </dp:domain-node>
+    <eth:ethernet-net name="Ethernet" uuid="54c9679d-7ad1-4db3-b8f6-81ca1555257b" />
+  </dp:domain>
+</omx>

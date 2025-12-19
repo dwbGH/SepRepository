@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Id="f37cb862-5e00-4251-a294-30e44591696e" Version="1.0.0" OutputPath="bin" UpgradeVersion="5">
+  <Files>
+    <SourceFile Name="IOS.omx" />
+  </Files>
+</Project>

@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Diagrams>
+  <omx Id="f37cb862-5e00-4251-a294-30e44591696e" OffsetX="0" OffsetY="0" Scale="1" SnapToGrid="false">
+    <link-unit Id="e0de0244-4bcf-4431-a196-8aecb53f2dd7" Left="40" Top="40" Width="168.64404296875" Height="32.7734375" />
+    <link-unit Id="45154c07-a247-49ca-83ff-d1a4f18482b0" Left="248.64404296875" Top="40" Width="163.697265625" Height="32.7734375" />
+    <domain Id="f27567d7-c2a3-49ec-aa19-ab75ad52aa27" Left="452.34130859375" Top="40" Width="111.69140625" Height="80.7734375" />
+  </omx>
+  <domain Id="f27567d7-c2a3-49ec-aa19-ab75ad52aa27" OffsetX="0" OffsetY="0" Scale="1" SnapToGrid="false">
+    <domain-node Id="95fb5cfc-1199-470a-9014-91fed517ff4b" Left="40" Top="40" Width="131.298828125" Height="56" />
+    <ethernet-net Id="54c9679d-7ad1-4db3-b8f6-81ca1555257b" Left="251.25" Top="20" Width="86.951171875" Height="28.8046875" />
+  </domain>
+  <domain-node Id="95fb5cfc-1199-470a-9014-91fed517ff4b" OffsetX="0" OffsetY="0" Scale="1" SnapToGrid="false">
+    <ethernet-adapter Id="0ad6c3a6-a09a-456b-ad58-3ed91829797a" Left="10" Top="311.015625" Width="154.298828125" Height="51.772083333333335" />
+    <io-server Id="b81d1c67-d2b5-4087-8120-463252261181" Left="405.46875" Top="272.48187255859375" Width="150" Height="150" />
+  </domain-node>
+  <io-server Id="b81d1c67-d2b5-4087-8120-463252261181" OffsetX="0" OffsetY="0" Scale="1" SnapToGrid="false">
+    <opcaeserver-module Id="339e2523-0c66-4f27-a4cb-f7f59db4ff47" Left="766.89599609375" Top="26" Width="124.10400390625" Height="32.7734375" />
+    <opcua-module Id="4a69b9b4-65d1-4128-931e-3944433e4492" Left="765.794921875" Top="98.7734375" Width="125.205078125" Height="32.7734375" />
+    <tcp-server Id="3c2a7397-f2d4-42ba-9a5d-c6a5b308cd16" Left="776.142578125" Top="171.546875" Width="114.857421875" Height="95.7734375" />
+    <history-module Id="52efbc34-44c6-4953-b1ba-8ca18651bd1c" Left="66" Top="171.546875" Width="144.9609375" Height="95.7734375" />
+    <application-object Id="7aefef70-611a-4a80-8518-c648c5b66231" Left="379.482421875" Top="89.48532104492188" Width="150" Height="100" />
+  </io-server>
+  <application-object Id="7aefef70-611a-4a80-8518-c648c5b66231" OffsetX="0" OffsetY="0" Scale="1" SnapToGrid="false">
+    <object Id="f66ae01d-4b3f-4dbb-8e6e-2e93f43afb7e" Left="438.486328125" Top="26" Width="150" Height="100" />
+  </application-object>
+  <object Id="f66ae01d-4b3f-4dbb-8e6e-2e93f43afb7e" OffsetX="0" OffsetY="0" Scale="1" SnapToGrid="false">
+    <parameter Id="b0a6a6d5-a80a-4ad6-b81a-6e00891e8848" Left="466.46484375" Top="26" Width="112.431640625" Height="22" />
+  </object>
+</Diagrams>
